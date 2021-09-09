@@ -1,4 +1,4 @@
-## [Portada](https://github.com/sefatecol/SFTLeishmaniasis/wiki/PORTADA)
+## [Home](https://github.com/sefatecol/SFTLeishmaniasis/wiki)
 ## Sprint 0
 ## Sprint 1
 ## Sprint 2
