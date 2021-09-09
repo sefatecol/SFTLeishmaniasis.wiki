@@ -1,7 +1,7 @@
-## [Home](https://github.com/sefatecol/SFTLeishmaniasis/wiki)
-## Sprint 0
-## Sprint 1
-## Sprint 2
-## Sprint 3
-## Sprint 4
-## Sprint 5
+## [_Home_](https://github.com/sefatecol/SFTLeishmaniasis/wiki)
+## [_Sprint 0_](https://github.com/sefatecol/SFTLeishmaniasis/wiki/Sprint-0)
+## [_Sprint 1_](https://github.com/sefatecol/SFTLeishmaniasis/wiki/Sprint-1)
+## [_Sprint 2_](https://github.com/sefatecol/SFTLeishmaniasis/wiki/Sprint-2)
+## [_Sprint 3_](https://github.com/sefatecol/SFTLeishmaniasis/wiki/Sprint-3)
+## [_Sprint 4_](https://github.com/sefatecol/SFTLeishmaniasis/wiki/Sprint-4)
+## [_Sprint 5_](https://github.com/sefatecol/SFTLeishmaniasis/wiki/Sprint-5)
