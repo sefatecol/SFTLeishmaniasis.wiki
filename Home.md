@@ -1,19 +1,19 @@
-# Bienvenido al repositorio del proyecto de seguimiento farmacoterapéutico
+# Bienvenido al repositorio del proyecto SEFATECOL®
 
 ## **Estructura del proyecto**
 
-### Sprint 0 :
- 1. Product Backlog Priorizado 
+### Sprint 0
+ 1. Product Backlog priorizado 
  2. Repositorio Github
  3. Gestión de la configuración
  4. Historias de usuario sprint 1
 
 ## Sprint 1
  1. Presentación MVC
-    - Interfaces Graficas de usuario
+    - Interfaces gráficas de usuario
     - Navegación entre interfaces
- 2. Informe de Retrospectiva
- 3. Historias de usuario sprint 2 
+ 2. Informe de retrospectiva
+ 3. Historias de usuario sprint 2
 
 ## Sprint 2
  1. Presentación MVC
@@ -43,3 +43,7 @@
    - Pruebas unitarias de la lógica desarrollada
  2. Informe de Retrospectiva
  3. Historias de usuario sprint 5
+
+## Anexos
+1. [Google Drive](https://drive.google.com/drive/folders/1vkZFV_AloSW3wQHTrJ91ycAmDsNJNXGY?usp=sharing)
+2. [Presentación proyecto](https://docs.google.com/presentation/d/1MyHOgqfd9PeYfkhFQ7CMrcP-nHOY0HxvmGpGw1UELx8/edit?usp=sharing)
